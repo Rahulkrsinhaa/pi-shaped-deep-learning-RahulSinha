@@ -1,4 +1,4 @@
-# Neural Network for Breast Cancer Classification - Aman 
+# Neural Network for Breast Cancer Classification - Rahul Sinha
 
 This project demonstrates how to build, train, and evaluate a feedforward neural network for a binary classification task. The goal is to predict whether a breast cancer tumor is malignant or benign based on a set of features.
 
